@@ -1,0 +1,6 @@
+{
+  "name": "HR Draw and Grouping Tool",
+  "description": "HR division tool to upload CSV or paste names, build prize draws, and perform automated member groupings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
